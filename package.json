@@ -31,6 +31,9 @@
     "preview": "vite preview",
     "test": "vitest run"
   },
+  "overrides": {
+    "undici": "8.14.1"
+  },
   "browserslist": {
     "production": [
       ">0.2%",
